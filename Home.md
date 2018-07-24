@@ -18,6 +18,18 @@
 ### 21st July 
 * off-day  
 ### 22nd July
+* Wrote a script to create separate fasta files for each protein that will be used for psi-blast
+* Created a bash script to check different window sizes for the input (window sizes of 13 15 17 19 21 23 25 were checked)
+* Downloaded uniref100 for psi-blast, installed blast as well. Tried to get an sample PSSM output file (in ASCII format) from BLAST website however files with ASCII format cannot be obtained from website anymore.
+### 23rd July
+* Created local database for psi-blast.
+* Literature search for the optimum number of iterations and e-value
+* Created a bash script to run psi-blast for all the protein files, saving psi-blast and PSSM output files separately.
+* Start running psi-blast (overnight)
+### 24th July
+* Found out that each psi-blast (with 3 iterations) takes around 65 min :(
+* Decided to split the data and run the program on several computer via SU student account. 
+* Due to time limitations considering to use uniref90 instead of uniref100 as well.
  
 
 
