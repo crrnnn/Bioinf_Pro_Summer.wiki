@@ -27,7 +27,7 @@
 * Created a bash script to run psi-blast for all the protein files, saving psi-blast and PSSM output files separately.
 * Start running psi-blast (overnight)
 ### 24th July
-* Found out that each psi-blast (with 3 iterations) takes around 65 min :(
+* Found out that each psi-blast (with 3 iterations) takes around 65 min :( Nightmare for 830 proteins!
 * Decided to split the data and run the program on several computer via SU student account. 
 * Due to time limitations considering to use uniref90 instead of uniref100 as well.
  
