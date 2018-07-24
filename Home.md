@@ -1,13 +1,24 @@
-Welcome to the Bioinf_Pro_Summer wiki!
+# Welcome to the Bioinf_Pro_Summer wiki!
 
-14&15th July === went through the carpentry tasks.  
-16th July === extracted features from dataset and created cross-validation sets for test and training.  
-17th July === one hot encoding, bash script that creating a template project folder structure. For this part tried to use dictVectorizer() but didn't work, as far as I understood it takes only string keys, not string values.  
-18th July === Literature research for required window size, window size of 19 or 21 gives the best results according to http://biomine.cs.vcu.edu/papers/CIBCB2006-1.pdf. So as a start picked 19 as window size.  
-19th July === Started working on sliding window algorithm, explored more_itertools since it provides tools that yield windows of items from an iterable. Tried to write the algorithm with stagger as well but it creates only groups of 3 elements so wasn't applicable for 19 window size.  
-20th July === Continued with the sliding window algorithm. Started working with Spyder instead of atom and iPython since it provides everything in one window. Functions from more_itertools didn't solve the padding problem which needed to be added in the beginning and end of each amino acid sequence in order to have more accurate results and not losing any aa-state information. So padding was added manually to the dictionary. After this step to create sliding windows, more_itertools.windowed was used which created windows of size 19 and after this more_itertools.flatten() was used to concatenate the one hot encoded amino acids in each window frame. Around this step found out that the .toarray function from the one hot encoder part was creating an extra set of square brackets in each list, this problem was solved by adding .reshape(21). To add the padding extend(), extendlist(), append() or add() functions didn't provide the required output instead '+' is used to add the padding. Also collapse() function was tried instead of flatten at first but it works in layers  (from top to bottom only, if no level specified it collapses everything to a single list) that's why  flatten() was used instead (in every each iteration) to be able to concatenate the lists in the required level. Created train and test sets to train SVM using single sequence information, using sklearn.  
-21st July === off-day  
-22nd July === 
+### 14&15th July  
+* went through the carpentry tasks.  
+### 16th July 
+* extracted features from dataset and created cross-validation sets for test and training. 
+###  17th July 
+* one hot encoding, bash script that creating a template project folder structure. For this part tried to use dictVectorizer() but didn't work, as far as I understood it takes only string keys, not string values.  
+### 18th July 
+* Literature research for required window size, window size of 19 or 21 gives the best results according to http://biomine.cs.vcu.edu/papers/CIBCB2006-1.pdf. So as a start picked 19 as window size.  
+### 19th July 
+* Started working on sliding window algorithm, explored more_itertools since it provides tools that yield windows of items from an iterable. Tried to write the algorithm with stagger as well but it creates only groups of 3 elements so wasn't applicable for 19 window size.  
+### 20th July 
+* Continued with the sliding window algorithm. 
+* Started working with Spyder instead of atom and iPython since it provides everything in one window. 
+* Functions from more_itertools didn't solve the padding problem which needed to be added in the beginning and end of each amino acid sequence in order to have more accurate results and not losing any aa-state information. So padding was added manually to the dictionary. After this step to create sliding windows, more_itertools.windowed was used which created windows of size 19 and after this more_itertools.flatten() was used to concatenate the one hot encoded amino acids in each window frame. Around this step found out that the .toarray function from the one hot encoder part was creating an extra set of square brackets in each list, this problem was solved by adding .reshape(21). To add the padding extend(), extendlist(), append() or add() functions didn't provide the required output instead '+' is used to add the padding. Also collapse() function was tried instead of flatten at first but it works in layers  (from top to bottom only, if no level specified it collapses everything to a single list) that's why  flatten() was used instead (in every each iteration) to be able to concatenate the lists in the required level. 
+* Created train and test sets to train SVM using single sequence information, using sklearn.  
+### 21st July 
+* off-day  
+### 22nd July
+ 
 
 
 
