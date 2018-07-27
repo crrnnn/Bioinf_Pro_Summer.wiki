@@ -29,7 +29,12 @@
 ### 24th July
 * Found out that each psi-blast (with 3 iterations) takes around 65 min :( Nightmare for 830 proteins!
 * Decided to split the data and run the program on several computer via SU student account. 
-* Due to time limitations considering to use uniref90 instead of uniref100 as well.
+* Due to time limitations considering to use uniref90 instead of uniref100 as well.  
+### 25th July
+* Give up on uniref100 and ran psi-blast with uniref90. In order to compensate the time lost with uniref100 ran the code in SU computers (proteins splitted into 10 batches) using the already available uniref90 local database. Psi-blast and PSSM files were ready and collected later at night.  
+### 26th July
+ 
+
  
 
 
