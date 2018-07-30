@@ -33,6 +33,17 @@
 ### 25th July
 * Give up on uniref100 and ran psi-blast with uniref90. In order to compensate the time lost with uniref100 ran the code in SU computers (proteins splitted into 10 batches) using the already available uniref90 local database. Psi-blast and PSSM files were ready and collected later at night.  
 ### 26th July
+* Wrote a script to extract the information from PSSM files. PSSM files contain information of substitution matrices and frequency calculations. So data were splitted in to two and separate lists were prepared for SVM. sliding windows were created for both lists each containing a padding of 20 since PSSM/psi blast results contain only 20 amino acids (no X). All information was collected in a new dictionary (pssm_dict) and states were called from the first dictionary (mydict) to create test and train sets for the PSSM result to train SVM. When program program was complete first tested with a small dataset and then it was run for different window sizes (13 to 25) overnight. Code was also modified to print the results in a text file for each window. Created a bash script to run the program with different window sizes. Pushed the final version to github.
+### 27th July
+* In the morning there wasn't any results yet so decided to run the program on several SU computers separately for each window size. To be able to have comparable results computers were checked to find the ones with same processors (cat /proc/cpuinfo). Had to install more_itertools and anaconda to my SU account to be able to run the program.  
+### 28th July
+* Results were ready by evening for all windows!
+### 29th July
+* Off-day  
+### 30th July  
+*
+ 
+ 
  
 
  
