@@ -37,7 +37,7 @@
 ### 27th July
 * In the morning there wasn't any results yet so decided to run the program on several SU computers separately for each window size. To be able to have comparable results computers were checked to find the ones with same processors (cat /proc/cpuinfo). Had to install more_itertools and anaconda to my SU account to be able to run the program.  
 ### 28th July
-* Results were ready by evening for all windows!
+* Results were ready by the evening for all windows!
 ### 29th July
 * Off-day  
 ### 30th July  
