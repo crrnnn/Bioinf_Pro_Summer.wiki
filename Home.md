@@ -42,7 +42,7 @@
 ### 29th July
 * Off-day  
 ### 30th July  
-* Wrote a script to plot the results of test scores and cross-validation scores of single sequence, multiple sequence substitution matrix and single sequence substitution matrix for all window sizes. 
+* Wrote a script to plot the results of test scores and cross-validation scores of single sequence, multiple sequence substitution matrix and single sequence substitution matrix for all window sizes. Highest score was obtained from the multiple seq. substitution matrix of window size 19.
 ### 31st July
 * Read the documentation and searched for literature to figure out how the parameters work and which values should be picked for grid-search to optimize the SVM. For the grid search required parameters should be added into a dictionary so that the GridSearchCV can do the calculations for each combination of parameters listed in the dictionary. Still couldn't figure out what values to use for each parameter... :/
 ### 1st August
