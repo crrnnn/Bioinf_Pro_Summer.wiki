@@ -42,11 +42,21 @@
 ### 29th July
 * Off-day  
 ### 30th July  
-* Wrote a script to plot the results of test scores and cross-validation scores of single sequence, multiple sequence substitution matrix and single sequence substitution matrix for all window sizes. Highest score was obtained from the multiple seq. substitution matrix of window size 19.
+* Wrote a script to plot the results of test scores and cross-validation scores of single sequence, multiple sequence substitution matrix and single sequence frequency matrix for all window sizes. Highest score was obtained from the multiple seq. substitution matrix of window size 19.
 ### 31st July
 * Read the documentation and searched for literature to figure out how the parameters work and which values should be picked for grid-search to optimize the SVM. For the grid search required parameters should be added into a dictionary so that the GridSearchCV can do the calculations for each combination of parameters listed in the dictionary. Still couldn't figure out what values to use for each parameter... :/
 ### 1st August
-*
+* Found out that the scores i got when i ran the program on my computer were different than the ones obtained from SU computers. Even though the distribution of scores were similar, highest score for multiple sequence substitution matrix was obtained from window size 17 (on my laptop) instead of window size 19. 
+* So as a start for the grid search decided to run the program with window sizes 17 & 19 again, changing the kernel parameters. Ran it on five different SU computers (same ones that used before) with sigmoid, poly, rbf, linear and precomputed. Got an error for the precomputed on ws 17 and didnt try for 19:
+Traceback (most recent call last):
+  File "parser.py", line 285, in <module>
+    model.fit(train_A, train_C)
+  File "/home/u2352/anaconda3/lib/python3.6/site-packages/sklearn/svm/base.py", line 164, in fit
+    raise ValueError("X.shape[0] should be equal to X.shape[1]")
+ValueError: X.shape[0] should be equal to X.shape[1]
+* Also decided to try higher k k-fold validation since i used the default settings and have only 1 fold for cross validation.
+### 2nd August
+* Linear kernel is taking alot of time, still waiting for the results. 
 
  
  
