@@ -56,7 +56,10 @@ Traceback (most recent call last):
 ValueError: X.shape[0] should be equal to X.shape[1]
 * Also decided to try higher k k-fold validation since i used the default settings and have only 1 fold for cross validation.
 ### 2nd August
-* Linear kernel is taking alot of time, still waiting for the results. 
+* Linear kernel is taking a lot of time, still waiting for the results. 
+### 3rd - 21st Agust
+Dear diary, I know it's been a while... unfortunately last two weeks didn't go so well.
+
 
  
  
