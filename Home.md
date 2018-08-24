@@ -57,13 +57,18 @@ ValueError: X.shape[0] should be equal to X.shape[1]
 * Also decided to try higher k k-fold validation since i used the default settings and have only 1 fold for cross validation.
 ### 2nd August
 * Linear kernel is taking a lot of time, still waiting for the results. 
-### 3rd - 21st Agust
+### 3rd - 10th Agust
 Dear diary, I know it's been a while... unfortunately last two weeks didn't go so well.
 After getting the results for svc with different kernels, started digging into the parameters to make an grid search. The more I read the more I got confused, also not including the cross validation for datasets in at first and re-running everything everything all together (including grid-search for all window sizes with my whole dataset, well yes it was not a good idea time consumption wise) gave me just anxiety and frustration. For cross-validation tried 10K fold first but the dataset was too small for it so finally decided to use 5k cross validation. For this part created 3 separate scripts for single sequence, substitution matrix and frequency matrix based predictors to run them separately and obtain results faster. Besides running these, also started a grid search on kernel rbf with 5k validation for widow sizes 17 and 19 since rbf had the highest scores with 1k cv. Then I started  waiting to get the results, I was not mentally ok anymore, it was just stress and frustration and getting more and more confused with the classifier parameters... searched for papers and examples at least to find the suitable ranges, that was also tough to find some concrete information. Then i decided to move on to the random forest and decision tree classifiers. And yet more information loaded to my fried brain, and I guess I had kind of a break down, didnt't even wanna see my laptop, totally made up my mind to quit programming and promised my self not to do any coding after i'm done with this programme! Because programming makes me angry and anxious and it is not worthed.
 So yeah sounds like a big self drama but thats how I felt that time and decided to take the first train to my friends place to have a week of and hopefully to calm down. 
+### 10th - 17th August ===> No Stockholm / No project vacation! 
 To be continued.... 
-
-
+### 18th August
+Finally had some energy to go back to work and check my results... 
+Were there any results? No!!!!!
+All my session on SU computers were ended before I could get any results! 
+Once more I cried...
+ 
  
  
  
