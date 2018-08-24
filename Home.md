@@ -58,16 +58,34 @@ ValueError: X.shape[0] should be equal to X.shape[1]
 ### 2nd August
 * Linear kernel is taking a lot of time, still waiting for the results. 
 ### 3rd - 10th Agust
-Dear diary, I know it's been a while... unfortunately last two weeks didn't go so well.
+* Dear diary, I know it's been a while... unfortunately last two weeks didn't go so well.
 After getting the results for svc with different kernels, started digging into the parameters to make an grid search. The more I read the more I got confused, also not including the cross validation for datasets in at first and re-running everything everything all together (including grid-search for all window sizes with my whole dataset, well yes it was not a good idea time consumption wise) gave me just anxiety and frustration. For cross-validation tried 10K fold first but the dataset was too small for it so finally decided to use 5k cross validation. For this part created 3 separate scripts for single sequence, substitution matrix and frequency matrix based predictors to run them separately and obtain results faster. Besides running these, also started a grid search on kernel rbf with 5k validation for widow sizes 17 and 19 since rbf had the highest scores with 1k cv. Then I started  waiting to get the results, I was not mentally ok anymore, it was just stress and frustration and getting more and more confused with the classifier parameters... searched for papers and examples at least to find the suitable ranges, that was also tough to find some concrete information. Then i decided to move on to the random forest and decision tree classifiers. And yet more information loaded to my fried brain, and I guess I had kind of a break down, didnt't even wanna see my laptop, totally made up my mind to quit programming and promised my self not to do any coding after i'm done with this programme! Because programming makes me angry and anxious and it is not worthed.
 So yeah sounds like a big self drama but thats how I felt that time and decided to take the first train to my friends place to have a week of and hopefully to calm down. 
 ### 10th - 17th August ===> No Stockholm / No project vacation! 
-To be continued.... 
+* To be continued.... 
 ### 18th August
-Finally had some energy to go back to work and check my results... 
+* Finally had some energy to go back to work and check my results... 
 Were there any results? No!!!!!
 All my session on SU computers were ended before I could get any results! 
 Once more I cried...
+### 19th August
+* Upset, frustrated and needed an immediate back-up plan!
+### 20th August
+* After discussing the issue with a classmate, decided to follow his idea and run the scripts on a 50% or even 25% dataset due to time constrains. So fixed code for a quarter size of a data set and started running it again (with different window sizes) on SU computers.
+### 21 August
+* Modified the script for for random forest, ran it for different window sizes, including a parameter optimization.
+Random forest is amazing! It is super fast and doesn't give me the anxiety of waiting :)
+For parameter optimization, after reading some documentation on skicit learn, decided to use randomsearchCV instead of gridsearchCV again due to time constrains. As it is mentioned on the website "http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.RandomizedSearchCV.html#sklearn.model_selection.RandomizedSearchCV" "for randomizedSearchCV not all parameter values are tried out like GridSearchCV, but rather a fixed number of parameter settings is sampled from the specified distributions. The number of parameter settings that are tried is defined by n_iter. So this method probably will not provide the optimum parameters, but still allow me to to search for some hyper parameter combinations within the defined ranges in parameter dictionary. Less is better than nothing I would say. I wish I had more time to go through all the possible combinations of different parameters, using the whole data set :/
+Also before finalizing my decision on randomsearchCV tried running the script only for one protein dataset both on random and grid search to see the difference on time consumption, unfortunately Grid search took way more time than randomized search. After finding the 50 proteins I can consider running random fores on full dataset actually.
+### 22nd August
+* Fixed the script for decision tree today, it was hard to find examples for the possible parameter ranges.
+### 23rd August
+* Finalized the parameter ranges for optimization of decision tree, and ran it for all window sizes. Kept using randomized search for optimization. Also checked my SVC results, which were still running btw, and again found out that it didn't go much far. the last script running was calculating the scores and performing grid search on quarter dataset, for single sequence, substitution matrix and frequency matrix respectively, and by the end of the day I only had the results for single sequence. Again, decided to follow another strategy and started only checking for different kernels on different window sizes with quarter dataset, on separate computers again, to finish it faster. Rbf was done for all windows. Started linear before going to bed since it takes longer time.
+### 24th August
+* Woke and found out all my ssh sessions were ended again. to be honest I can't get frustrated anymore, feels like universe doesn't want me to optimize my SVC... Is there an update or restart on lab computers every Thursday night btw? we will see whats gonna happen. maybe a randomized search for the rest of the parameters if can get at least the kernel results. it will be nice to have more results, i need to discuss in my report. fingers crossed ;) 
+* and yes, dear diary, finally i managed to update you with the stories of my unsuccessful optimization attempts. yes i will also push everything to github as well, no worries.. Let me focus on the 50 proteins right now. It seems a bit complicated to be honest. Secondary structure file that i downloaded yesterday from PDB contains the dssp predictions and there are so many gaps within each amino acid sequences and it has 8 states. more to be fixed :/ 
+
+
  
  
  
