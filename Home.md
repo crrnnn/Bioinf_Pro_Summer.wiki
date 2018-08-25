@@ -83,10 +83,12 @@ Wish there were some papers available just like the "How many trees in a random 
 ### 23rd August
 * Finalized the parameter ranges for optimization of decision tree, and ran it for all window sizes. Kept using randomized search for optimization. Also checked my SVC results, which were still running btw, and again found out that it didn't go much far. the last script running was calculating the scores and performing grid search on quarter dataset, for single sequence, substitution matrix and frequency matrix respectively, and by the end of the day I only had the results for single sequence. Again, decided to follow another strategy and started only checking for different kernels on different window sizes with quarter dataset, on separate computers again, to finish it faster. Rbf was done for all windows. Started linear before going to bed since it takes longer time.
 * Dear diary, what is this "Warning: using -h 0 may be faster?" I keep having the same warning since the beginning. I asked google, classmates, collegues, stackoverflow, skitlearn, python etc. there is no information about it, seems like no one has experienced it before (i know that cannot be true, maybe it is not that important). But what is that -h stand for and how do I change the value?????
-
 ### 24th August
 * Woke and found out all my ssh sessions were ended again. to be honest I can't get frustrated anymore, feels like universe doesn't want me to optimize my SVC... Is there an update or restart on lab computers every Thursday night btw? we will see whats gonna happen. maybe a randomized search for the rest of the parameters if can get at least the kernel results. it will be nice to have more results, i need to discuss in my report. fingers crossed ;) 
 * and yes, dear diary, finally i managed to update you with the stories of my unsuccessful optimization attempts. yes i will also push everything to github as well, no worries.. Let me focus on the 50 proteins right now. It seems a bit complicated to be honest. Secondary structure file that i downloaded yesterday from PDB contains the dssp predictions and there are so many gaps within each amino acid sequences and it has 8 states. more to be fixed :/ 
+* got a culled protein list from PISCES, to narrow down the options.
+### 25th August 
+Finally pushed everything that I have so far! Except the result files in my SU account...
 
 
  
