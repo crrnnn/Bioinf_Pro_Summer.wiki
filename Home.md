@@ -89,7 +89,8 @@ Wish there were some papers available just like the "How many trees in a random 
 * got a culled protein list from PISCES, to narrow down the options.
 ### 25th August 
 Finally pushed everything that I have so far! Except the result files in my SU account...
-
+### 25th - 30th August
+Dear Diary, I managed to finalize my code to create model and save it and to use later on in the predictor. Yes finally  have a predictor now :) I testes it with smaller sets of my data set and then ran it on 50 proteins. according to my results so far I will keep using a PSSM based model with a random forest classifier due to  time and accuracies. Universe cursing me on svm optimization is still on, I had to re-run everything when i realized that all my results are for only window size 19. now i have results for all kernels except linear, and im giving up on linear svm, it takes ages. now I also have code to analyze the results of my predictor as well, but it was really hard to fix the dssp file formats and my dear friend Dimitri helped me a lot by fixing the file format. I picked my 50 proteins randomly from pisces list btw, hope i picked good ones ;) I excluded the very shorts segments of peptides to avoid problems. SO yes, now i just need to make some good looking graphs to present my results and discuss them in the report. Wish me luck diary, i wanna finish the report today. Ohh i will also get the segment overlap scores from ### http://proteinmodel.org/AS2TS/SOV/sov.html
 
  
  
